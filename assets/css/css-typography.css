@@ -1,0 +1,163 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+.color-name{
+    color: white;
+}
+
+.rgb{
+    color: rgb(255, 255, 255);
+}
+
+.rgba{
+    color: rgba(255, 255, 255, .2);
+}
+
+.hexcode{
+    color: #ffffff;
+}
+
+.opacity{
+    color: white;
+    opacity: .2;
+}
+
+/* font-family */
+.serif{
+    font-family: serif;
+}
+
+.sans-serif{
+    font-family:sans-serif;
+}
+
+.monospace{
+    font-family: monospace;
+}
+
+/* font size */
+.fs-in-px{
+    font-size: 32px;
+}
+
+.fs-in-em{
+    font-size: 2em;
+}
+
+.fs-in-percent{
+    font-size: 200%;
+}
+
+.parent-size{
+    font-size: 32px;
+}
+
+.child-in-px{
+    font-size: 12px;
+}
+
+.child-in-em-percent{
+    font-size: 200%;
+}
+
+/* font-weight */
+
+.bold{
+    font-weight: bold;
+}
+
+.bolder{
+    font-weight: bolder;
+}
+
+.lighter{
+    font-weight: lighter;
+}
+
+.fw-numerical-value{
+    font-weight:900 ;
+    /* 100 to 900 */
+}
+
+/* font-style */
+.italic{
+    font-style: italic;
+}
+
+.oblique{
+    font-style: oblique;
+}
+
+.normal{
+    font-style: normal;
+}
+
+/* text-transform and text-decoration */
+
+.lowercase{
+    text-transform: lowercase;
+    text-decoration: underline;
+}
+
+.uppercase{
+    text-transform: uppercase;
+    text-decoration: overline;
+}
+
+.capitalize{
+    text-transform: capitalize;
+    text-decoration: line-through;
+}
+
+.none{
+    text-decoration: none;
+    color: white;
+}
+
+/* text-align */
+.center{
+    text-align: center;
+}
+
+.right{
+    text-align: right;
+}
+
+.parent-center{
+    text-align: center;
+}
+
+.left{
+    text-align: left;
+}
+
+.text-shadow{
+    text-shadow: 5px 5px 6px salmon;
+}
+
+.width-300{
+    width: 300px;
+}
+
+.indent-px{
+    text-indent: 50%;
+}
+
+.indent-perc{
+    text-indent: 50px;
+}
+.indent-em{
+    text-indent: 5em;
+}
+
+.letter-spacing{
+    letter-spacing: 20px;
+}
+
+.word-spacing{
+    word-spacing: 50px;
+}
+

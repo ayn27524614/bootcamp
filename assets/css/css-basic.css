@@ -1,0 +1,34 @@
+h2{
+    color:purple;
+}
+
+*{
+    text-decoration: underline;
+}
+
+.selected-paragraph {
+color:green;
+}
+
+#id-paragraph{
+    color:salmon;
+}
+
+h3.header {
+    color:yellow;
+}
+
+h3{
+    color:blue;
+}
+
+/* parent-child*/
+
+ol li span a{
+    background-color: aqua;
+}
+
+ .parent .child-1 a{
+        background-color: tomato;
+    }
+

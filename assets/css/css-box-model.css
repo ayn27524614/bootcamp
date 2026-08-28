@@ -1,0 +1,155 @@
+.background-blue {
+    background-color: blue;
+    width: 50px;
+    height: 50px;
+}
+
+.background-red {
+    background-color: rgb(255,0,0);
+    opacity: 5;
+    width: 50px;
+    height: 50px;
+}
+
+.background-rgba{
+    background-color: rgba(251,144,100, .3);
+    width: 50px;
+    height: 50px;
+}
+
+.background-hexcode{
+    background-color: #fa8072;
+    width: 50px;
+    height: 50px;
+}
+
+.margin{
+    background-color: brown;
+    color: white;
+    margin: 10px 20px 30px 40px;
+}
+
+.individual-margin{
+    margin-top: 30px;
+    margin-left: 80px;
+}
+
+.padding {
+    background-color: crimson;
+    color: white;
+    padding: 10px 30px 50px 70px;
+}
+
+.individual-padding{
+    background-color: purple;
+    color: white;
+    padding-bottom: 60px;
+    padding-left: 120px;
+}
+
+.solid {
+    border-width: 15px;
+    border-color: tomato;
+    border-style: solid;
+}
+
+.botted {
+    border-width: 15px;
+    border-color: teal;
+    border-style: dotted;
+}
+
+.dashed {
+    border-width: 15px;
+    border-color: purple;
+    border-style: dashed;
+}
+
+.double {
+    border-width: 15px;
+    border-color: salmon;
+    border-style: double;
+}
+
+.groove{
+    border-width:  15px;
+    border-color: green;
+    border-style: groove;
+}
+
+.ridge {
+    border-width: 15px;
+    border-color: dodgerblue;
+    border-style: ridge;
+}
+
+.inset {
+    border-width: 15px;
+    border-color: crimson;
+    border-style: inset;
+}
+
+.outset {
+    border-width: 15px;
+    border-color: pink;
+    border-style: outset;
+}
+
+.border-shorthand {
+    border: 5px solid darkred;
+}
+
+.individual-border {
+    margin-top: 20px;
+    height: 250px;
+    width:300px;
+    border-top: 1px solid red;
+    border-right: 5px dashed green;
+    border-bottom: 10px dotted blue;
+    border-left: 6px double salmon;
+}
+
+.overflow-hidden{
+    border: 1px solid red;
+    height: 150px;
+    width: 100px;
+    overflow: hidden;
+}
+
+.overflow-scroll{
+    border: 1px solid blue;
+    height: 150px;
+    width: 100px;
+    overflow: scroll;
+}
+
+.box-shadow {
+    box-shadow: 5px 10px 16px 2px crimson;
+}
+
+.content-box {
+    box-sizing: content-box;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    border: 3px solid red;
+}
+
+.border-box {
+    box-sizing: border-box;
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    border: 3px solid blue;
+}
+
+/* centerring box */
+.centering-box{
+    width: 300px;
+    height: 300px;
+    border: 4px solid red;
+    padding: 20px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}

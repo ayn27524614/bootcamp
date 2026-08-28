@@ -1,0 +1,44 @@
+.box{
+    display: block;
+    width: 150px;
+    padding: 20px;
+    /* background-color: lightgreen; */
+    margin-bottom: 10px
+}
+
+.test-inline{
+    display: inline-block;
+    background-color: black;
+    color: #fff;
+
+    /* 
+     Note: Inline will accept padding 
+           Inline will accept margin -but the direction will horizontal only
+    */
+    padding: 20px;  /* add 20px space on all sides */
+    margin: 50px;
+
+    /* 
+     display: inline - will not accept width and height
+    */
+
+    /* Square box */
+    width: 100px;
+    height: 100px;
+}
+
+.span-2{
+    display: none;
+}
+
+#my-own-box{
+    background-color: black;
+}
+
+.box{
+    background-color: red;
+}
+
+.box-3{
+    background-color: green;
+}

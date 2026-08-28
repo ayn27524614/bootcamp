@@ -1,0 +1,30 @@
+.box{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+}
+
+.red{
+    background: red;
+    top: 150px;
+    left: 150px;
+
+    /* This is our current topic */
+    z-index: 3;
+}
+
+.blue{
+    background: blue;
+    top: 100px;
+    left: 100px;
+
+    /* This is our current topic */
+    z-index: 2;
+}
+
+.yellow{
+    background: yellow;
+    top: 50px;
+    left: 50px;
+    z-index: 1;
+}

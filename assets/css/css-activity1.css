@@ -1,0 +1,27 @@
+table{
+border: 1px solid black;
+border-collapse: collapse;
+text-align: center;
+}
+
+.blue{
+    color: blue;
+}
+
+th{
+    background-color: #ff7f7f;
+    color: white;
+}
+
+.odd{
+    background-color: #ffd1b3;
+}
+
+img{
+    width: 20px;
+    height: 20px;
+}
+
+
+
+

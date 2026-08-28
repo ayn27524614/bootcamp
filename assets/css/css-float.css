@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+}
+
+.parent-box{
+    width: 60%;
+    border: 4px dashed black;
+    overflow: auto;
+    padding: 20px;
+    box-shadow: 5px 5px 6px gray;
+    margin: 20px;
+}
+
+.float-left{
+    border: 2px solid red;
+    float: left;
+    width: 50%;
+    height: 400px;
+    padding: 20px;
+}
+
+.float-right{
+    border: 2px solid blue;
+    float: right;
+    width: 50%;
+    height: 400px;
+    padding: 20px;
+}
+
+.clear-float{
+    border: 2px solid green;
+    clear: both;
+}

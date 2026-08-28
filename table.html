@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Element</title>
+</head>
+
+<body>
+    <h1>Table Element</h1>
+
+    <!-- table = parent element -->
+    <table border="1">
+        <!-- tr =table row = child element -->
+        <tr>
+            <!-- th = table header = child element -->
+            <th>Name</th>
+            <th>Adress</th>
+            <th>Contact Number</th>
+        </tr>
+        <tr>
+            <!-- td = table data(column) = child element -->
+            <td>John Doe</td>
+            <td>123 Main St, Cityville</td>
+            <td>(123) 456-7890</td>
+        </tr>
+        <tr>
+            <!-- td = table data(column) = child element -->
+            <td>Steve Doe</td>
+            <td>123 Main St, Cityville</td>
+            <td>(123) 456-7890</td>
+        <tr>
+            <!-- td = table data(column) = child element -->
+            <td>Jane Doe</td>
+            <td>123 Main St, Cityville</td>
+            <td>(123) 456-7890</td>
+        </tr>
+    </table>
+
+    <h1>Modern Table</h1>
+    <table border="1">
+        <!-- thead = table head section -->
+        <thead>
+            <tr>
+                <!-- th = table header = child element -->
+                <th>Name</th>
+                <th>Adress</th>
+                <th>Contact Number</th>
+            </tr>
+        </thead>
+
+        <!-- tbody = table body section -->
+
+        <tbody>
+            <tr>
+                <!-- td = table data(column) = child element -->
+                <td>John Doe</td>
+                <td>123 Main St, Cityville</td>
+                <td>(123) 456-7890</td>
+            </tr>
+            <tr>
+                <!-- td = table data(column) = child element -->
+                <td>Steve Doe</td>
+                <td>123 Main St, Cityville</td>
+                <td>(123) 456-7890</td>
+            <tr>
+        </tbody>
+
+        <!-- tfoot = table footer section -->
+        <tfoot>
+            <tr>
+                <!-- td = table data(column) = child element -->
+                <td>Jane Doe</td>
+                <td>123 Main St, Cityville</td>
+                <td>(123) 456-7890</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <h2>Tale with colspan</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email Address</th>
+            <th colspan="2">Contact</th>
+            <!-- <th></th> -->
+        </tr>
+        <tr>
+            <td>001</td>
+            <th>John Doe</th>
+            <td>johndoe@email.com</td>
+            <td>123-456-7890</td>
+            <td>098-765-4321</td>
+        </tr>
+         <tr>
+            <td>002</td>
+            <th>John Doe</th>
+            <td>johndoe@email.com</td>
+            <td>123-456-7890</td>
+            <td>098-765-4321</td>
+        </tr>
+         <tr>
+            <td colspan="3">003</td>
+            <!-- <th>John Doe</th> -->
+            <!-- <td>johndoe@email.com</td> -->
+            <td>123-456-7890</td>
+            <td>098-765-4321</td>
+        </tr>
+    </table>
+
+    <h2>Tsble with rowspan</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <td>Bill Gates</td>
+            <td>Steve Jobs</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Contact Numbers</th>
+            <td>540586543688</td>
+            <td>567846678978</td>
+        </tr>
+        <tr>
+            <!-- <td></td> -->
+            <td>4566786655566</td>
+            <td>5668896555579</td>
+        </tr>
+    </table>
+</body>
+</html>

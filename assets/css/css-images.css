@@ -1,0 +1,26 @@
+.background-image {
+    background-image: url(../images/rabbit1.jpg);
+    height:  300px;
+    width: 450px;
+    background-size: 60px 90px;
+    border: 1px solid crimson;
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.width{
+    width: 200px;
+}
+
+body{
+    background-image:url(../images/images.jpeg);
+    background-attachment: fixed;
+}
+
+.new-image{
+    background: url(../images/rabbit2.jpg) aquamarine center left scroll no-repeat; 
+    height: 500px;
+    width: 700px;
+    background-size: 100px 250px;
+    
+}
